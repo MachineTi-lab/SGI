@@ -1,0 +1,15 @@
+# Python & Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
+
+# Generated heavy outputs (keep only the comparison figure for README)
+ciktilar/*
+!ciktilar/karsilastirma_tablosu.png
